@@ -1,0 +1,23 @@
+{
+  "name": "frame-sync-card-battle",
+  "version": "1.0.0",
+  "description": "A multiplayer frame-synchronized card battle system with anti-jitter capabilities",
+  "scripts": {
+    "install:all": "cd game-core-server && npm install && cd ../game-client && npm install",
+    "dev:server": "cd game-core-server && npm run dev",
+    "dev:client": "cd game-client && npm run dev",
+    "build:server": "cd game-core-server && npm run build",
+    "build:client": "cd game-client && npm run build",
+    "build": "npm run build:server && npm run build:client",
+    "start:server": "cd game-core-server && npm start"
+  },
+  "keywords": [
+    "frame-sync",
+    "multiplayer",
+    "card-game",
+    "phaser3",
+    "socket.io"
+  ],
+  "author": "",
+  "license": "MIT"
+}
